@@ -6,7 +6,7 @@
 <title>Mini-Tetris</title>
 <style>
   :root {
-    --bg: #0d2818;
+    --bg: #000000;
     --panel: #1a1d29;
     --border: #2a2f40;
     --text: #e6e9f0;
@@ -37,7 +37,7 @@
     position: relative;
   }
   canvas {
-    background: #08210f;
+    background: #000000;
     border: 2px solid var(--border);
     border-radius: 8px;
     display: block;
@@ -402,7 +402,7 @@
 
   function draw() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
-    ctx.fillStyle = '#08210f';
+    ctx.fillStyle = '#000000';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     drawGridLines();
 
